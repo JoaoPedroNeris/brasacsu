@@ -26,11 +26,7 @@ const NAV: NavItem[] = [
 export function Logo({ className }: { className?: string }) {
   return (
     <div className={cx("flex items-center gap-2", className)}>
-      <svg viewBox="0 0 64 64" className="h-9 w-9" aria-hidden>
-        <rect width="64" height="64" rx="14" fill="#15803d" />
-        <path d="M32 12 54 32 32 52 10 32Z" fill="#facc15" />
-        <circle cx="32" cy="32" r="9" fill="#1d4ed8" />
-      </svg>
+      <img src="/logo.png" alt="BRASA CSU" width={40} height={40} className="h-10 w-10 shrink-0" />
       <div className="leading-tight">
         <div className="font-extrabold tracking-tight">BRASA CSU</div>
         <div className="text-xs text-slate-500">Board 2026–2027</div>

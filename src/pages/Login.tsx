@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from "react";
 import { supabase } from "../lib/supabase";
 import { Button, Field, inputCls } from "../components/ui";
-import { Logo } from "../components/Layout";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -22,9 +21,13 @@ export default function Login() {
   return (
     <div className="flex min-h-full items-center justify-center bg-gradient-to-br from-green-700 via-green-600 to-blue-700 p-4">
       <div className="w-full max-w-sm rounded-3xl bg-white p-7 shadow-2xl">
-        <Logo className="mb-6" />
-        <h1 className="mb-1 text-2xl font-extrabold">Bem-vindo(a) de volta!</h1>
-        <p className="mb-6 text-sm text-slate-500">Entre com o email e a senha que o admin te passou.</p>
+        <div className="mb-6 flex flex-col items-center text-center">
+          <img src="/logo.png" alt="BRASA CSU" width={96} height={96} className="mb-3 h-24 w-24 drop-shadow" />
+          <div className="text-lg font-extrabold">BRASA CSU</div>
+          <div className="text-xs text-slate-500">Board 2026–2027</div>
+        </div>
+        <h1 className="mb-1 text-center text-2xl font-extrabold">Bem-vindo(a)!</h1>
+        <p className="mb-6 text-center text-sm text-slate-500">Entre com o email e a senha que o admin te passou.</p>
         <form onSubmit={submit} className="space-y-4">
           <Field label="Email">
             <input type="email" autoComplete="email" required className={inputCls} value={email} onChange={(e) => setEmail(e.target.value)} />

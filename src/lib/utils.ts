@@ -60,8 +60,8 @@ export const UPDATE_KIND: Record<UpdateKind, { label: string; emoji: string; cls
 };
 
 export const EVENT_KIND: Record<EventKind, { label: string; color: string }> = {
-  evento: { label: "Evento", color: "#15803d" },
-  reuniao: { label: "Reunião", color: "#1d4ed8" },
+  evento: { label: "Evento", color: "#2b5c2f" },
+  reuniao: { label: "Reunião", color: "#295ed0" },
   prazo_externo: { label: "Data importante", color: "#a16207" },
 };
 

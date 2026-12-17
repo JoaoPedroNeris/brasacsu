@@ -146,7 +146,7 @@ export function Card({ children, className }: { children: ReactNode; className?:
   return <div className={cx("rounded-2xl border border-slate-200 bg-white shadow-sm", className)}>{children}</div>;
 }
 
-export function ProgressBar({ value, color = "#15803d" }: { value: number; color?: string }) {
+export function ProgressBar({ value, color = "#2b5c2f" }: { value: number; color?: string }) {
   const v = Math.max(0, Math.min(100, value));
   return (
     <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
