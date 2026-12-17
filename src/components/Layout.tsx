@@ -1,6 +1,6 @@
 import { useCallback, useMemo, useRef, useState, useEffect } from "react";
 import { NavLink, Outlet, useNavigate, useSearchParams } from "react-router-dom";
-import { Activity, CalendarDays, ClipboardList, Flag, Home, LogOut, NotebookPen, Plus, Search, Settings, Users } from "lucide-react";
+import { Activity, CalendarDays, ClipboardList, Flag, Home, KeyRound, LogOut, NotebookPen, Plus, Search, Settings, Users } from "lucide-react";
 import { useAuth } from "../lib/auth";
 import { useData } from "../lib/data";
 import { UiContext, type NewEventDefaults } from "../lib/ui-state";
@@ -165,6 +165,9 @@ export default function Layout() {
               <button onClick={() => void signOut().then(() => navigate("/"))} className="flex items-center gap-1 text-xs text-slate-500 hover:text-red-600">
                 <LogOut size={12} /> Sair
               </button>
+              <button onClick={() => navigate("/senha")} className="flex items-center gap-1 text-xs text-slate-500 hover:text-green-700">
+                <KeyRound size={12} /> Trocar senha
+              </button>
             </div>
           </div>
         </aside>
@@ -177,6 +180,9 @@ export default function Layout() {
               <Button onClick={() => setNewTask({})} className="whitespace-nowrap">
                 <Plus size={18} /> <span className="hidden sm:inline">Nova tarefa</span>
               </Button>
+              <button onClick={() => navigate("/senha")} className="rounded-lg p-2 text-slate-500 hover:bg-slate-100 lg:hidden" aria-label="Trocar senha">
+                <KeyRound size={18} />
+              </button>
               <button onClick={() => void signOut()} className="rounded-lg p-2 text-slate-500 hover:bg-slate-100 lg:hidden" aria-label="Sair">
                 <LogOut size={18} />
               </button>
